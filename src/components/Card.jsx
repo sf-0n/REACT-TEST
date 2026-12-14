@@ -1,11 +1,11 @@
 import React from 'react'
 
-export default function Card() {
+export default function Card({name, price, enStock, qteEnStock}) {
   return (
-    <div>
-        <h1>Title</h1>
-        <h2>Article : Clavier</h2>
-        <h2>Prix : 20</h2>
+    <div className='myCard'>
+        <h2>{name}</h2>
+        <h2>{price} $</h2>
+        <h3>{enStock ? qteEnStock+" En Stock" : "Stock Unavailable"}</h3>
     </div>
   )
 }
