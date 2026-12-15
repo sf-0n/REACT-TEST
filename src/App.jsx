@@ -12,11 +12,11 @@ function App() {
   console.log(price);
 
   const produits = [
-    { name: "Clavier", price: "20", enStock: true, qteEnStock: "54" },
-    { name: "Souris", price: "15", enStock: true, qteEnStock: "30" },
-    { name: "Écran", price: "150", enStock: true, qteEnStock: "12" },
-    { name: "Casque", price: "45", enStock: false, qteEnStock: "0" },
-    { name: "Webcam", price: "60", enStock: true, qteEnStock: "8" },
+    { id: 0, detail: { name: "Clavier", price: "20", qteEnStock: 54 }},
+    { id: 1, detail: { name: "Souris", price: "15", qteEnStock: 30 }},
+    { id: 2, detail: { name: "Écran", price: "150", qteEnStock: 12 }},
+    { id: 3, detail: { name: "Casque", price: "45", qteEnStock: 0 }},
+    { id: 4, detail: { name: "Webcam", price: "60", qteEnStock: 1 }}
   ];
 
   return (
@@ -24,7 +24,7 @@ function App() {
       <h1>Hello</h1>
       <Header />
       <div className="myCards">
-        {produits.length !== 0 ? produits.map((p) => <Card {...p} />) : "Il n y as aucune projet"}
+        {produits.length !== 0 ? produits.map((p) => <Card key={p.id} {...p.detail} />) : "Il n y as aucune projet"}
       </div>
     </>
 
