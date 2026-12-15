@@ -24,7 +24,7 @@ function App() {
       <h1>Hello</h1>
       <Header />
       <div className="myCards">
-        {produits.length !== 0 ? produits.map((p) => <Card key={p.id} {...p.detail} />) : "Il n y as aucune projet"}
+        {produits.length !== 0 ? produits.map((p) => <Card key={p.id}   />) : "Il n y as aucune produit"}
       </div>
     </>
 
